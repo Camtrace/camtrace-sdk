@@ -9,7 +9,7 @@
     "buffer": "^6.0.3",
     "event-emitter-es6": "^1.1.5",
     "ucfirst": "^1.0.0",
-    "ws": "^8.6.0",
+    "ws": "^8.23.2",
     "wsse": "^5.1.0"
   },
   "devDependencies": {
